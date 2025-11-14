@@ -1,9 +1,10 @@
 body{
-    color:white
- background:black
+    color:white;
+ background:black;
+ font-family: "Faculty Gliphic";serif;
 }
 
-.chamda
+.chamda{
 background:READ;
 padding-bottom: 80px;
 padding-top: 80px;
